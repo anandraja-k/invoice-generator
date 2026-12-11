@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Invoice Generator",
+    "slug": "invoice-generator",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "invoicegenerator",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.magamu.invoicegenerator"
+    },
+    "android": {
+      "package": "com.magamu.invoicegenerator",
+      "adaptiveIcon": {
+        "backgroundColor": "#0F2B5B",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-sharing",
+      "@react-native-community/datetimepicker",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Invoice Generator to access your photos so you can add your business logo and signature to invoices."
+        }
+      ]
+    ]
+  }
+}
